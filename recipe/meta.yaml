@@ -4,7 +4,7 @@
 
 package:
   name: r-ffield
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: FField_{{ version }}.tar.gz
@@ -15,7 +15,7 @@ source:
 
 build:
   noarch: generic
-  number: 1007
+  number: 1008
   rpaths:
     - lib/R/lib/
     - lib/
